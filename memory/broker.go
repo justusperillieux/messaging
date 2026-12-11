@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/justusschock/messaging"
+	"github.com/justusperillieux/messaging"
 )
 
 type consumer[T any] struct {

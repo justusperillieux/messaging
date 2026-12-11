@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/justusschock/messaging"
-	"github.com/justusschock/messaging/memory"
+	"github.com/justusperillieux/messaging"
+	"github.com/justusperillieux/messaging/memory"
 )
 
 // FR-MSG-12, FR-MSG-16

@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/justusschock/messaging"
+	"github.com/justusperillieux/messaging"
 )
 
 // Factory creates the publisher and subscriber under test, typically the same
