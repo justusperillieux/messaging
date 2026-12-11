@@ -7,9 +7,9 @@ import (
 	"testing/synctest"
 	"time"
 
-	"github.com/justusschock/messaging"
-	"github.com/justusschock/messaging/conformance"
-	"github.com/justusschock/messaging/memory"
+	"github.com/justusperillieux/messaging"
+	"github.com/justusperillieux/messaging/conformance"
+	"github.com/justusperillieux/messaging/memory"
 )
 
 // The in-memory broker performs no I/O, so the suite runs inside a synctest

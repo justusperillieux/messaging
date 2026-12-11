@@ -7,7 +7,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/justusschock/messaging"
+	"github.com/justusperillieux/messaging"
 )
 
 type recordingPublisher struct {

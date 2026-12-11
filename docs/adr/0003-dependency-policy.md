@@ -13,7 +13,7 @@
 Recorded retrospectively for the first public release. A messaging
 abstraction sits low in an application's dependency graph; every dependency
 it pulls in reaches every user. The module depends on the standard library
-and on one module, `github.com/justusschock/concurrency`, whose
+and on one module, `github.com/justusperillieux/concurrency`, whose
 `ParallelMap` bounds the parallel calls in `FanoutPublisher` and whose
 `ErrInvalidLimit` the constructor wraps. Message IDs are UUIDv7 strings
 generated with `crypto/rand` and `time` rather than a UUID library.
@@ -44,7 +44,7 @@ generated with `crypto/rand` and `time` rather than a UUID library.
 ## Decision
 
 We will depend only on the standard library and `concurrency`. Any new
-dependency, including another `justusschock` library, needs an ADR. Broker
+dependency, including another `justusperillieux` library, needs an ADR. Broker
 clients and protocol libraries belong in adapter modules, not in this one.
 
 ## Consequences

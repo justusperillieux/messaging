@@ -4,7 +4,7 @@ import (
 	"context"
 	"sync/atomic"
 
-	"github.com/justusschock/messaging"
+	"github.com/justusperillieux/messaging"
 )
 
 const (

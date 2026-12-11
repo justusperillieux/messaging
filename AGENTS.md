@@ -54,7 +54,7 @@ No behaviour is added or changed before the documents that govern it say so.
 
 ## Layout
 
-One Go module, `github.com/justusschock/messaging`:
+One Go module, `github.com/justusperillieux/messaging`:
 
 - `.` (package `messaging`): `Envelope`, message IDs, `Subscription`, the
   ports (`Publisher`, `Subscriber`, `Delivery`, `Handler`, `Requester`,
@@ -73,7 +73,7 @@ One Go module, `github.com/justusschock/messaging`:
 1. **Small, explicit contracts.** Every exported type and function documents
    its behaviour, errors, concurrency safety and cancellation.
 2. **Dependencies.** Standard library plus
-   `github.com/justusschock/concurrency` only (ADR-0003). Any new
+   `github.com/justusperillieux/concurrency` only (ADR-0003). Any new
    dependency needs an ADR; broker clients and protocol libraries belong in
    adapter modules, not here.
 3. **Errors.** Sentinel errors and typed errors are part of the API; wrap
